@@ -1,59 +1,65 @@
-🎵 Spotify Clone
+<h1 align="center">🎵 Spotify Clone</h1>
 
-A simple Spotify Clone built using HTML, CSS, and JavaScript.
+<p align="center">
+A modern Spotify-inspired music player built with HTML, CSS and JavaScript.
+</p>
 
-🚀 Features
+<p align="center">
+  <a href="https://arfath-7861.github.io/Spotify-clone/">
+    <img src="https://img.shields.io/badge/Live-Demo-green?style=for-the-badge">
+  </a>
 
-- Play and Pause Music
-- Music Progress Bar
-- Song Search Box
-- Responsive User Interface
-- Spotify Inspired Design
-- Glassmorphism Song Card
-- Music Controls (Play, Previous, Next)
+  <a href="https://github.com/arfath-7861">
+    <img src="https://img.shields.io/badge/GitHub-Arfath_Gorte-black?style=for-the-badge&logo=github">
+  </a>
 
-🛠️ Technologies Used
+  <a href="https://instagram.com/arfath_7861">
+    <img src="https://img.shields.io/badge/Instagram-@arfath_7861-E4405F?style=for-the-badge&logo=instagram">
+  </a>
+</p>
+
+---
+
+## 🚀 Features
+
+✅ Play & Pause Music
+
+✅ Progress Bar
+
+✅ Responsive Design
+
+✅ Spotify Inspired UI
+
+✅ Glassmorphism Effects
+
+✅ Interactive Music Controls
+
+---
+
+## 🛠️ Tech Stack
 
 - HTML5
 - CSS3
 - JavaScript
 
-📂 Project Structure
+---
 
-Spotify-clone/
-│
-├── index.html
-├── style.css
-├── script.js
-├── spotify.png
-├── cover.pg.jpg
-├── beats.png
-├── song.mp3.mp3
-└── logo.png
+## 🌐 Live Demo
 
-🎯 Future Improvements
+🔗 https://arfath-7861.github.io/Spotify-clone/
 
-- Multiple Songs Playlist
-- Volume Control
-- Sidebar Navigation
-- Dark/Light Theme Toggle
-- User Authentication
-- Dynamic Music Library
+---
 
-🌐 Live Demo
+## 👨‍💻 Author
 
-GitHub Pages Link:
-https://arfath-7861.github.io/Spotify-clone/
+### Arfath Gorte
 
-👨‍💻 Author
+**Full Stack Developer | Computer Engineering Student**
 
-Arfath
+📷 Instagram: @arfath_7861
 
-Built as a frontend web development project to practice HTML, CSS, and JavaScript.
+💻 GitHub: github.com/arfath-7861
 
-📱 Connect With Me
-
-- Instagram: https://instagram.com/arfath_7861
-- GitHub: https://github.com/arfath-7861
+---
 
 ⭐ If you like this project, don't forget to star the repository.
