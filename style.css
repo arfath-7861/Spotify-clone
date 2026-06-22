@@ -1,0 +1,159 @@
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    margin:0;
+    padding:0;
+    background-image:url("bg.png");
+    background-size:cover;
+    background-position:center;
+    font-family:Arial, sans-serif;
+}
+
+.bar{
+   animation: beat 0.5s infinite;
+}
+
+nav{
+    background:black;
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    align-items:center;
+    list-style:none;
+    height:60px;
+}
+
+nav ul li{
+    padding:0 15px;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    font-size:1.3rem;
+    font-weight:bold;
+}
+
+.brand img{
+    width:40px;
+    margin-right:10px;
+}
+.container{
+    min-height:72vh;
+    width:70%;
+    margin-left:250px;
+    border-radius:20px;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.7),
+    rgba(0,0,0,0.8)),
+    url("beats.png");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.songInfo{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+
+    padding:25px;
+    border-radius:20px;
+
+    text-align:center;
+    color:white;
+
+    box-shadow:
+    0 0 25px rgba(30,215,96,0.5);
+}
+#searchBox{
+    width:150px;
+}
+
+#cover{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 0 20px #1DB954;
+}
+
+#playBtn{
+    background:#1DB954;
+    color:white;
+
+    border:none;
+    padding:12px 25px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+    font-size:16px;
+}
+.bottom{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    position:fixed;
+    bottom:0;
+
+    width:100%;
+    background:#181818;
+
+    padding:20px;
+    text-align:center;
+}
+
+.songInfo{
+    transition:0.3s;
+}
+
+.songInfo:hover{
+    transform:scale(1.05);
+}
+
+#playBtn:hover{
+    transform:scale(1.1);
+}
+
+#progressBar{
+    width:80%;
+}
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 60px;
+    width: 200px;
+    height: 100%;
+    background: #000;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li{
+    padding: 15px 0;
+    cursor: pointer;
+}
+
+.sidebar li:hover{
+    color: #1DB954;
+}

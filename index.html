@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body> 
+
+    <nav>
+        <ul>
+            <li class="brand">
+                <img src="spotify.png" alt="">
+                Spotify
+            </li>
+
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+    </nav>
+
+<div class="sidebar">
+    <h3>Menu</h3>
+
+    <ul>
+        <li>🏠 Home</li>
+        <li>🔍 Search</li>
+        <li>📚 Library</li>
+        <li>❤️ Liked Songs</li>
+        <li>🎵 Playlists</li>
+    </ul>
+</div>
+
+    <div class="container">
+
+        <div class="songInfo">
+            <img src="cover.pg.jpg" id="cover">
+
+            <h2 id="songName">Believer</h2>
+            <p>Imagine Dragons</p>
+        </div>
+
+    </div>
+
+    <div class="bottom">
+
+        <input type="range" id="progressBar" min="0" max="100" value="0">
+        <input type="text" id="searchBox" placeholder="Search song...">
+        <input type="range" id="volumeBar" min="0" max="100" value="100">
+
+     <button type="button" id="previous">⏮</button>
+     <button type="button" id="playBtn">▶ Play</button>
+     <button type="button" id="next">⏭</button>
+    </div>
+
+    <audio id="audio" src="song.mp3.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
