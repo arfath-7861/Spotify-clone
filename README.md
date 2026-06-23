@@ -52,13 +52,9 @@ A modern Spotify-inspired music player built with HTML, CSS and JavaScript.
 
 ## 👨‍💻 Author
 
-### Arfath Gorte
+###          Arfath Gorte
 
 **Full Stack Developer | Computer Engineering Student**
-
-📷 Instagram: @arfath_7861
-
-💻 GitHub: github.com/arfath-7861
 
 ---
 
